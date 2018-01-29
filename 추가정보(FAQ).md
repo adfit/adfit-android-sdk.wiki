@@ -36,3 +36,19 @@ Google Play Service SDK 설정과 관련해 보다 자세한 사항은 [Setting 
 
 [^1]: http://tools.android.com/recent/dealingwithdependenciesinandroidprojects
 [^2]: https://developer.android.com/google/play-services/setup.html?hl=ko
+
+### Q7. 3.0.0 이후 에러 코드는 어떻게 되나요?
+
+code = 101, 필수 권한을 추가하지 않은 경우 전달되는 에러
+
+code = 201, AdFit으로부터 발급받은 유효한 client id가 없거나 틀린경우 전달되는 에러이다.
+
+code = 202, 광고 요청 도중 전달되는 에러. 보통 일시적인 네트워크 오류일 경우 발생한다.
+
+code = 301, 해당 애플리케이션에 유효하지 않은 광고가 수신된 경우 전달되는 에러.
+
+code = 302, 광고는 정상적으로 요청했으나 광고서버에서 보내줄 광고가 없는 경우. (NO_AD)
+
+code = 501, 광고를 보여줄 수 없는 경우에 호출된다.
+
+code = 601, SDK 내부에서 발생된 에러이다. SDK 배포자에게 알려주어 처리되도록 해야한다.
