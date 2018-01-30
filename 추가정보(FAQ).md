@@ -39,6 +39,8 @@ Google Play Service SDK 설정과 관련해 보다 자세한 사항은 [Setting 
 
 ### Q7. 3.0.0 이후 에러 코드는 어떻게 되나요?
 
+AdListener 의 onAdFailed(int code) 에서 확인할 수 있습니다.
+
 code = 101, 필수 권한을 추가하지 않은 경우 전달되는 에러
 
 code = 201, AdFit으로부터 발급받은 유효한 client id가 없거나 틀린경우 전달되는 에러이다.
