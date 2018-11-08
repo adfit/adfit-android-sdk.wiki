@@ -14,17 +14,13 @@ AdFit은 유효 광고의 100% 노출을 보장하지 않습니다. 유효 광�
 
 어떠한 사유로 광고 내려받기가 실패할 경우에는 AdListener 인터페이스의 onAdFailed 를 설정해 필요한 기능을 앱에 맞게 설정하시면 됩니다.
 
-### Q4. 시스템 앱에서 Expandable 광고가 보이지 않습니다. 왜 그런건가요?
-
-키보드 앱과 같은 시스템 앱에서는 기존 광고 영역을 자유롭게 변경하기 어려운 관계로 Expandable(확장형) 광고를 보여주기 어렵습니다. 따라서 시스템 앱에서는 단순 클릭형 배너만 노출됩니다.
-
-### Q5. Build PATH 에 라이브러리가 있는데도 앱 사용시 오류가 납니다.
+### Q4. Build PATH 에 라이브러리가 있는데도 앱 사용시 오류가 납니다.
 
 Android Tools 버전 17 부터는 libs 폴더에 있는 라이브러리는 앱에 자동으로 포함됩니다.
 
 만약 libs 폴더에 있지 않은 경우에는 해당 라이브러리가 Export 되고 있는지 반드시 확인해야 합니다.
 
-### Q6. 2.3.0 이후 SDK로 변경하면 구글 광고 ID를 SDK 내에서 생성해주는건지 답변부탁드립니다.
+### Q5. 2.3.0 이후 SDK로 변경하면 구글 광고 ID를 SDK 내에서 생성해주는건지 답변부탁드립니다.
 
 SDK 내에서 Google 광고 ID를 생성해주지는 않습니다.
 
@@ -37,7 +33,7 @@ Google Play Service SDK 설정과 관련해 보다 자세한 사항은 [Setting 
 [^1]: http://tools.android.com/recent/dealingwithdependenciesinandroidprojects
 [^2]: https://developer.android.com/google/play-services/setup.html?hl=ko
 
-### Q7. 3.0.0 이후 에러 코드는 어떻게 되나요?
+### Q6. 3.0.0 이후 에러 코드는 어떻게 되나요?
 
 AdListener 의 onAdFailed(int code) 에서 확인할 수 있습니다.
 
