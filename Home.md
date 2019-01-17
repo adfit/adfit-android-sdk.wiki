@@ -1,2 +1,0 @@
-- [시작하기](https://github.com/adfit/adfit-android-sdk/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
-- [추가정보(FAQ)](https://github.com/adfit/adfit-android-sdk/wiki/%EC%B6%94%EA%B0%80%EC%A0%95%EB%B3%B4(FAQ))
