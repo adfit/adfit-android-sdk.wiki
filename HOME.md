@@ -114,6 +114,8 @@ adView.loadAd()  // 광고 요청
 * 광고 요청에 실패한 경우, 이전 광고가 계속 노출됩니다.
 * 광고 갱신 주기는 [AdFit 플랫폼](http://adfit.biz.daum.net)에서 설정 가능합니다.
 * Java 코드는 BannerJavaSampleActivity를 참조하시기 바랍니다.
+* [Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle#lc)에 따라 
+BannerAdView의 pause/resume/destroy API를 호출하지 않을 경우, 광고 수신에 있어 불이익을 받을 수 있습니다.
 * [Lifecycle 라이브러리](https://developer.android.com/topic/libraries/architecture/lifecycle) 사용이 불가능한 경우, 
 각 이벤트 시점에 맞는 메소드(ex. onResume())를 직접 오버라이드하여 호출합니다.
 
