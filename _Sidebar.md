@@ -1,3 +1,3 @@
-- [시작하기](https://github.com/adfit/adfit-android-sdk/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
-- [배너광고 연동](https://github.com/adfit/adfit-android-sdk/wiki/%EA%B4%91%EA%B3%A0%EB%B0%B0%EB%84%88%EC%97%B0%EB%8F%99)
-- [추가정보(FAQ)](https://github.com/adfit/adfit-android-sdk/wiki/%EC%B6%94%EA%B0%80%EC%A0%95%EB%B3%B4(FAQ))
+- [시작하기](https://github.com/adfit/adfit-android-sdk/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#adfit-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
+- [배너 광고 추가하기](https://github.com/adfit/adfit-android-sdk/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#%EB%B0%B0%EB%84%88-%EA%B4%91%EA%B3%A0-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
+- [추가정보(FAQ)](https://github.com/adfit/adfit-android-sdk/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#faq)
