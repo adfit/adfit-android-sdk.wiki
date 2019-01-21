@@ -19,7 +19,7 @@ Kotlin과 Google Play Service SDK 설정 방법에 대해서는 아래 사이트
 
 Adfit SDK를 추가하는 방법은 다음과 같습니다.
 
-1. 먼저 최상위 `build.gradle` 파일에 Maven repository를 추가합니다.
+1. 먼저 최상위 [`build.gradle`](https://github.com/adfit/adfit-android-sdk/blob/master/build.gradle) 파일에 Maven repository를 추가합니다.
     ```gradle
     allprojects {
         repositories {
@@ -29,7 +29,7 @@ Adfit SDK를 추가하는 방법은 다음과 같습니다.
         }
     }
     ```
-2. App 모듈 `build.gradle` 파일에 최신 버전의 Adfit SDK를 추가합니다.
+2. App 모듈 [`build.gradle`](https://github.com/adfit/adfit-android-sdk/blob/master/app/build.gradle) 파일에 최신 버전의 Adfit SDK를 추가합니다.
     ```gradle
     dependencies {
         implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
@@ -48,7 +48,7 @@ Adfit SDK를 추가하는 방법은 다음과 같습니다.
 
 배너 광고를 노출할 위치에 아래와 같이 BannerAdView를 추가합니다.
 
-**activity_banner_sample.xml**
+[**activity_banner_sample.xml**](https://github.com/adfit/adfit-android-sdk/blob/master/app/src/main/res/layout/activity_banner_sample.xml)
 ```xml
 <com.kakao.adfit.ads.ba.BannerAdView
     android:layout_width="wrap_content"
@@ -66,7 +66,7 @@ Adfit SDK를 추가하는 방법은 다음과 같습니다.
 배너 광고를 요청하기 위해서는 BannerAdView 설정이 필요합니다.  
 BannerAdView를 설정하고 광고를 요청하는 코드는 다음과 같습니다.
 
-**BannerSampleActivity.kt**
+[**BannerSampleActivity.kt**](https://github.com/adfit/adfit-android-sdk/blob/master/app/src/main/java/com/kakao/adfit/publisher/sample/BannerSampleActivity.kt)
 ```kotlin
 val adView: BannerAdView
 adView.setClientId("your-clientId")  // 할당 받은 광고 단위(clientId) 설정
@@ -113,7 +113,7 @@ adView.loadAd()  // 광고 요청
 * 모든 api는 메인 스레드(UI 스레드)에서 호출하시기 바랍니다.
 * 광고 요청에 실패한 경우, 이전 광고가 계속 노출됩니다.
 * 광고 갱신 주기는 [AdFit 플랫폼](http://adfit.biz.daum.net)에서 설정 가능합니다.
-* Java 코드는 BannerJavaSampleActivity를 참조하시기 바랍니다.
+* Java 코드는 [BannerJava320x50Activity.java](https://github.com/adfit/adfit-android-sdk/blob/master/app/src/main/java/com/kakao/adfit/publisher/sample/BannerJava320x50Activity.java) 파일을 참조하시기 바랍니다.
 * [Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle#lc)에 따라 
 BannerAdView의 pause/resume/destroy API를 호출하지 않을 경우,  **광고 수신에 불이익을 받을 수 있습니다.**
 * [Lifecycle 라이브러리](https://developer.android.com/topic/libraries/architecture/lifecycle) 사용이 불가능한 경우, 
